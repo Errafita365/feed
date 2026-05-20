@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ComicVerso - Noticias del Mundo del Cómic</title>
+    <link>https://github.com/rafaeljaenporras/rss-comics</link>
+    <description>Canal de sindicación con las últimas noticias, lanzamientos y análisis del mundo de los cómics: Marvel, DC, Image, Invincible y mucho más.</description>
+    <language>es-ES</language>
+    <copyright>Copyright 2026 Rafael Jaén Porras</copyright>
+    <managingEditor>rafael.jaen@ejemplo.com (Rafael Jaén Porras)</managingEditor>
+    <webMaster>rafael.jaen@ejemplo.com (Rafael Jaén Porras)</webMaster>
+    <pubDate>Mon, 18 May 2026 10:00:00 +0200</pubDate>
+    <lastBuildDate>Mon, 18 May 2026 12:00:00 +0200</lastBuildDate>
+    <category>Cómics</category>
+    <generator>Absolute RSS Editor</generator>
+    <ttl>60</ttl>
+
+    <item>
+      <title>Invincible: Robert Kirkman anuncia un nuevo spin-off en Image Comics</title>
+      <link>https://ejemplo.com/invincible-spinoff-kirkman</link>
+      <description>El creador de Invincible confirma una nueva serie ambientada en el mismo universo, centrada en los Guardianes del Globo y con dibujo de un artista invitado de excepción.</description>
+      <author>rafael.jaen@ejemplo.com (Rafael Jaén Porras)</author>
+      <category>Image Comics</category>
+      <pubDate>Mon, 18 May 2026 10:00:00 +0200</pubDate>
+      <guid isPermaLink="false">comicverso-001</guid>
+      <enclosure url="https://ejemplo.com/imagenes/invincible.jpg" length="204800" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title>Marvel relanza X-Men con una nueva etapa tras "From the Ashes"</title>
+      <link>https://ejemplo.com/marvel-xmen-relanzamiento</link>
+      <description>La Casa de las Ideas cierra la era "From the Ashes" y prepara un nuevo arranque para los mutantes con equipos creativos de primer nivel y varias colecciones simultáneas.</description>
+      <author>rafael.jaen@ejemplo.com (Rafael Jaén Porras)</author>
+      <category>Marvel</category>
+      <pubDate>Sun, 17 May 2026 18:30:00 +0200</pubDate>
+      <guid isPermaLink="false">comicverso-002</guid>
+      <enclosure url="https://ejemplo.com/imagenes/xmen.jpg" length="184320" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title>DC amplía su Universo Absoluto con dos nuevas colecciones</title>
+      <link>https://ejemplo.com/dc-universo-absoluto-ampliacion</link>
+      <description>Tras el éxito de Absolute Batman, Superman y Wonder Woman, DC Comics anuncia la incorporación de Absolute Flash y Absolute Green Lantern al sello Absolute.</description>
+      <author>rafael.jaen@ejemplo.com (Rafael Jaén Porras)</author>
+      <category>DC Comics</category>
+      <pubDate>Sat, 16 May 2026 12:15:00 +0200</pubDate>
+      <guid isPermaLink="false">comicverso-003</guid>
+      <enclosure url="https://ejemplo.com/imagenes/absolute-dc.jpg" length="156000" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title>Análisis: "Saga" vuelve tras su parón con un tomo demoledor</title>
+      <link>https://ejemplo.com/analisis-saga-vuelta</link>
+      <description>Brian K. Vaughan y Fiona Staples retoman Saga con un nuevo arco argumental que confirma por qué sigue siendo una de las mejores obras del cómic independiente actual.</description>
+      <author>rafael.jaen@ejemplo.com (Rafael Jaén Porras)</author>
+      <category>Análisis</category>
+      <pubDate>Fri, 15 May 2026 09:45:00 +0200</pubDate>
+      <guid isPermaLink="false">comicverso-004</guid>
+      <enclosure url="https://ejemplo.com/imagenes/saga.jpg" length="172500" type="image/jpeg" />
+    </item>
+
+    <item>
+      <title>Daredevil: Born Again estrena su segunda temporada y dispara las ventas del cómic</title>
+      <link>https://ejemplo.com/daredevil-born-again-temporada2</link>
+      <description>El éxito de la serie de Disney+ ha multiplicado la demanda del cómic clásico de Frank Miller, agotando varias reediciones en cuestión de días en librerías especializadas.</description>
+      <author>rafael.jaen@ejemplo.com (Rafael Jaén Porras)</author>
+      <category>Adaptaciones</category>
+      <pubDate>Thu, 14 May 2026 16:20:00 +0200</pubDate>
+      <guid isPermaLink="false">comicverso-005</guid>
+      <enclosure url="https://ejemplo.com/imagenes/daredevil.jpg" length="198400" type="image/jpeg" />
+    </item>
+
+  </channel>
+</rss>
